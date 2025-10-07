@@ -1,6 +1,9 @@
-# When an object has many optional or mandatory parameters, using a standard constructor can become confusing and error-prone.
+# When an object has many optional or mandatory parameters,
+# using a standard constructor can become confusing and error-prone.
 
-# The Builder Pattern provides a clear, step-by-step approach to object creation, making it easier to set only the necessary properties without worrying about parameter order.
+# The Builder Pattern provides a clear, step-by-step approach to object creation,
+# making it easier to set only the necessary properties without
+# worrying about parameter order.
 
 
 # Ex: 

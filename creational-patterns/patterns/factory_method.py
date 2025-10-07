@@ -1,12 +1,17 @@
-# - Define an interface for creating an object, but let subclasses decide which class to instantiate.
+# - Define an interface for creating an object, but let subclasses decide
+#   which class to instantiate.
 
-# - The main difference between a "factory method" and an "abstract factory" is that the factory method is a method, and an abstract factory is an object.
+# - The main difference between a "factory method" and an "abstract factory" is that
+#   the factory method is a method, and an abstract factory is an object.
 
 # Benefits:
 
-# - Decoupling of Concrete Classes: The Factory Method isolates the client code from the specific concrete classes it instantiates. 
+# - Decoupling of Concrete Classes: The Factory Method isolates the client code from
+#   the specific concrete classes it instantiates.
 
-# - Subclass Responsibility for Object Creation: The Factory Method allows subclasses to decide which concrete class to instantiate. This "pluggable" nature makes it easy to extend the system with new object types without modifying existing code
+# - Subclass Responsibility for Object Creation: The Factory Method allows subclasses
+#   to decide which concrete class to instantiate. This "pluggable" nature makes it
+#   easy to extend the system with new object types without modifying existing code.
 
 
 # Ex:

@@ -1,8 +1,11 @@
 # benefits:
 
-# - Reduced Cost of Object Creation: Creating new objects can be resource-intensive in terms of time and computation. The Prototype pattern avoids this by cloning existing, fully initialized objects.
+# - Reduced Cost of Object Creation: Creating new objects can be resource-intensive
+#   in terms of time and computation. The Prototype pattern avoids this by cloning existing,
+#   fully initialized objects.
 
-# - Simplified Object Creation:  client code doesn't need to know the concrete classes of the objects it needs to create.
+# - Simplified Object Creation:  client code doesn't need to know the concrete classes of the
+#   objects it needs to create.
 
 
 # Ex:
